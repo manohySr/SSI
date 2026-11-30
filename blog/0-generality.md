@@ -6,9 +6,9 @@ The web evolved from Web 1.0, where users could mainly read information online, 
 
 We want to build a self-sovereign identity (SSI) system in which a person owns their identity and personal information and can use it without unnecessarily revealing sensitive data. Instead of allowing a centralized entity to control all personal data, SSI gives users control over their own information.
 
-We plan to build a proof of concept or minimum viable product. Because national-level production is beyond our available resources, our first objective is an experiment that validates the key ideas and architecture.
+We plan to build a proof of concept or minimum viable product. Because national-level production is beyond our available resources, our objective is to experiment.
 
-Madagascar is still developing its digital infrastructure, and Malagasy organizations continue to digitize physical records. This context provides an opportunity to consider SSI principles directly, rather than first building a fully centralized identity platform.
+From my personal (opinionated) view, Madagascar is still developing its digital infrastructure, and Malagasy organizations continue to digitize physical records. This context provides an opportunity to consider SSI principles directly, rather than first building a fully centralized identity platform.
 
 ## Big Picture
 
